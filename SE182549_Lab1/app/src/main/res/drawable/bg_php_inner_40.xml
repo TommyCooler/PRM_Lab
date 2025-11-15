@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Nền ô -->
+    <item>
+        <shape>
+            <solid android:color="#00BCD4"/> <!-- xanh cyan như hình minh họa -->
+        </shape>
+    </item>
+
+    <!-- Viền lọt lòng (cách 40dp mọi phía) -->
+    <item android:left="40dp" android:top="40dp" android:right="40dp" android:bottom="40dp">
+        <shape>
+            <solid android:color="@android:color/transparent"/>
+            <stroke android:width="2dp" android:color="#3F51B5"/> <!-- viền xanh dậm -->
+            <corners android:radius="6dp"/>
+        </shape>
+    </item>
+</layer-list>

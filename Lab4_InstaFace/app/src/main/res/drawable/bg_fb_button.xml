@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- nền trắng 20–30% để tạo cảm giác disabled -->
+    <solid android:color="@color/fb_btn_tint"/>
+    <corners android:radius="@dimen/radius_8"/>
+</shape>

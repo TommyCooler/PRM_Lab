@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="ig_start">#833AB4</color>  <!-- tím -->
+    <color name="ig_end">#FD1D1D</color>    <!-- hồng/đỏ -->
+    <color name="trans_white_50">#80FFFFFF</color>
+    <color name="fb_blue">#3B5998</color>
+    <color name="fb_btn_tint">#33FFFFFF</color> <!-- 20% trắng -->
+</resources>

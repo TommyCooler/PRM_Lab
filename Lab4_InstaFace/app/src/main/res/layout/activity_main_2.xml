@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootFb"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_fb_solid">
+
+    <!-- Facebook logo (decorative) -->
+    <ImageView
+        android:id="@+id/imgFbLogo"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="@dimen/logo_margin_top"
+        android:src="@drawable/facebook"
+        android:contentDescription="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Language row: English • Change -->
+    <LinearLayout
+        android:id="@+id/langRow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_16"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/imgFbLogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/tvLanguage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/fb_language"
+            android:textSize="@dimen/text_16"
+            android:textColor="@color/white_80"/>
+
+        <TextView
+            android:id="@+id/tvDot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="  •  "
+            android:textSize="@dimen/text_16"
+            android:textColor="@color/white_60"/>
+
+        <TextView
+            android:id="@+id/tvChange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/fb_change"
+            android:textStyle="bold"
+            android:textSize="@dimen/text_16"
+            android:textColor="@color/white"/>
+    </LinearLayout>
+
+    <!-- Email or Phone -->
+    <EditText
+        android:id="@+id/etEmailPhone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_24"
+        android:layout_marginEnd="@dimen/space_24"
+        android:layout_marginTop="@dimen/space_32"
+        android:background="@android:color/transparent"
+        android:hint="@string/fb_email_or_phone"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white_80"
+        android:textSize="@dimen/text_16"
+        android:inputType="textEmailAddress|text"
+        android:imeOptions="actionNext"
+        app:layout_constraintTop_toBottomOf="@id/langRow"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- underline for Email/Phone -->
+    <View
+        android:id="@+id/lineEmail"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginStart="@dimen/space_24"
+        android:layout_marginEnd="@dimen/space_24"
+        android:background="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/etEmailPhone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/etFbPassword"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_24"
+        android:layout_marginEnd="@dimen/space_24"
+        android:layout_marginTop="@dimen/space_16"
+        android:background="@android:color/transparent"
+        android:hint="@string/fb_password"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white_80"
+        android:textSize="@dimen/text_16"
+        android:inputType="textPassword"
+        android:imeOptions="actionDone"
+        app:layout_constraintTop_toBottomOf="@id/lineEmail"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- underline for Password (lighter) -->
+    <View
+        android:id="@+id/linePassword"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginStart="@dimen/space_24"
+        android:layout_marginEnd="@dimen/space_24"
+        android:background="@color/white_40"
+        app:layout_constraintTop_toBottomOf="@id/etFbPassword"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- LOG IN button (disabled style look) -->
+    <Button
+        android:id="@+id/btnFbLogin"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/btn_height"
+        android:layout_marginStart="@dimen/space_24"
+        android:layout_marginEnd="@dimen/space_24"
+        android:layout_marginTop="@dimen/space_18"
+        android:text="@string/fb_log_in"
+        android:textAllCaps="true"
+        android:textStyle="bold"
+        android:textSize="@dimen/text_16"
+        android:textColor="@color/white_80"
+        android:background="@drawable/bg_fb_button"
+        app:layout_constraintTop_toBottomOf="@id/linePassword"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Sign Up & Forgot links -->
+    <TextView
+        android:id="@+id/tvFbSignup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_32"
+        android:text="@string/fb_signup"
+        android:textSize="@dimen/text_16"
+        android:textColor="@color/white_80"
+        app:layout_constraintTop_toBottomOf="@id/btnFbLogin"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvFbForgot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_12"
+        android:text="@string/fb_forgot_password"
+        android:textSize="@dimen/text_16"
+        android:textColor="@color/white_80"
+        app:layout_constraintTop_toBottomOf="@id/tvFbSignup"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Help "?" bottom-right -->
+    <TextView
+        android:id="@+id/btnHelp"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_margin="@dimen/space_16"
+        android:background="@drawable/bg_help_circle"
+        android:gravity="center"
+        android:text="?"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

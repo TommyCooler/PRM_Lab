@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">InstagramLogin</string>
+    <string name="forgot_help">Forgot your login details? <b>Get help signing in.</b></string>
+    <string name="login_with_facebook">Log in with Facebook</string>
+    <string name="dont_have_account">Don\'t have an account? <b>Sign up.</b></string>
+    <string name="hint_username">User name</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">Log in</string>
+    <string name="label_or">OR</string>
+    <string name="fb_language">English</string>
+    <string name="fb_change">Change</string>
+    <string name="fb_email_or_phone">Email or Phone</string>
+    <string name="fb_password">Password</string>
+    <string name="fb_log_in">LOG IN</string>
+    <string name="fb_signup">Sign Up for Facebook</string>
+    <string name="fb_forgot_password">Forgot Password?</string>
+</resources>

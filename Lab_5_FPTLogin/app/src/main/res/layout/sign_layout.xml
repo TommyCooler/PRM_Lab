@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/ivLogo2"
+        android:layout_width="120dp" android:layout_height="60dp"
+        android:src="@drawable/fpt_logo"
+        android:layout_centerHorizontal="true"
+        android:contentDescription="@string/app_name"/>
+
+    <TextView
+        android:id="@+id/tvTitleSign"
+        android:layout_below="@id/ivLogo2"
+        android:layout_marginTop="12dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Đăng ký" android:textStyle="bold" android:textSize="22sp"
+        android:layout_centerHorizontal="true"/>
+
+    <EditText
+        android:id="@+id/etEmailSign"
+        android:layout_below="@id/tvTitleSign"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Email"
+        android:inputType="textEmailAddress"/>
+
+    <EditText
+        android:id="@+id/etPasswordSign"
+        android:layout_below="@id/etEmailSign"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Mật khẩu"
+        android:inputType="textPassword"/>
+
+    <EditText
+        android:id="@+id/etRePasswordSign"
+        android:layout_below="@id/etPasswordSign"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Nhập lại Password"
+        android:inputType="textPassword"/>
+
+    <Button
+        android:id="@+id/btnSignUp"
+        android:layout_below="@id/etRePasswordSign"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:text="Đăng ký"/>
+
+    <Button
+        android:id="@+id/btnBackLogin"
+        android:layout_below="@id/btnSignUp"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:text="Quay lại Đăng nhập"/>
+</RelativeLayout>

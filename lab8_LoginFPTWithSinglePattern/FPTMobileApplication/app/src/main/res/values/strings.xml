@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">FPT Application</string>
+
+    <string name="login">Đăng Nhập</string>
+    <string name="username">Email hoặc số điện thoại</string>
+    <string name="password">Mật khẩu</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="or">Hoặc</string>
+    <string name="register">Đăng kí tài khoản</string>
+
+    <string name="signup">Đăng Kí Tài Khoản</string>
+    <string name="confirm_password">Nhập lại Password</string>
+    <string name="signup_button_text">Đăng ký</string>
+    <string name="login_prompt">Đã có tài khoản? chọn Đăng nhập</string>
+    <string name="relogin">Quay lại Đăng nhập</string>
+
+    <string name="login_huy">LoginActivityHuy</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">Welcome!</string>
+    <string name="invalid_username">User name không đúng</string>
+    <string name="invalid_password">Mật khẩu phải > 5 ký tự</string>
+    <string name="login_failed">Đăng nhập không thành công</string>
+    <string name="noaccount">Bạn chưa có tài khoản? <b>Hãy tạo một tài khoản</b></string>
+    <string name="welcome_message">Bạn đã đăng nhập thành công!</string>
+</resources>

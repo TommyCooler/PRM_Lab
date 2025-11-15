@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CountNumber</string>
+    <string name="hello_toast">Hello Toast</string>
+    <string name="toast">TOAST</string>
+    <string name="count">COUNT</string>
+    <string name="reset">RESET</string>
+</resources>

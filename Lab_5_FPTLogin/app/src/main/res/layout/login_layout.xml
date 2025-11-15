@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="186dp"
+        android:layout_height="131dp"
+        android:layout_centerHorizontal="true"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/fpt_logo" />
+
+    <TextView
+        android:id="@+id/tvTitleLogin"
+        android:layout_below="@id/ivLogo"
+        android:layout_marginTop="12dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Đăng Nhập" android:textStyle="bold" android:textSize="22sp"
+        android:layout_centerHorizontal="true"/>
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_below="@id/tvTitleLogin"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Email hoặc số điện thoại"
+        android:inputType="textEmailAddress"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_below="@id/etEmail"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Mật khẩu"
+        android:inputType="textPassword"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_below="@id/etPassword"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:text="Đăng nhập"
+        android:enabled="false"/>
+
+    <TextView
+        android:id="@+id/tvNoAccount"
+        android:layout_below="@id/btnLogin"
+        android:layout_marginTop="14dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Bạn chưa có tài khoản? Hãy tạo một tài khoản"
+        android:textSize="14sp"
+        android:layout_centerHorizontal="true"/>
+
+    <TextView
+        android:id="@+id/tvOr"
+        android:layout_below="@id/tvNoAccount"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Hoặc" android:layout_centerHorizontal="true"/>
+
+    <Button
+        android:id="@+id/btnGoSignUp"
+        android:layout_below="@id/tvOr"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:text="Đăng kí tài khoản"/>
+</RelativeLayout>

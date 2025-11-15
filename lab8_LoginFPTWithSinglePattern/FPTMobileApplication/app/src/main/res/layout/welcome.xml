@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout_welcome"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:contentDescription="Welcome_pages"
+    android:padding="16dp"
+    android:background="@color/background_color">
+
+    <!-- FPT Logo -->
+    <ImageView
+        android:id="@+id/image_fpt_logo_welcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="120dp"
+        android:contentDescription="lo_fpt"
+        android:src="@drawable/image_fpt_logo_welcome"
+        tools:ignore="ImageContrastCheck" />
+
+    <!-- Welcome Text -->
+    <TextView
+        android:id="@+id/text_welcome_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:contentDescription="Welcome_message"
+        android:text="xin chào"
+        android:layout_below="@+id/image_fpt_logo_welcome"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+
+    <!-- ImageView cho hình đại diện (avatar) hình tròn -->
+    <ImageView
+        android:id="@+id/avatar_image"
+        android:layout_width="150dp"
+        android:layout_height="200dp"
+        android:layout_below="@id/text_welcome_message"
+        android:layout_centerHorizontal="true"
+        android:alpha="1.0"
+        android:clickable="false"
+        android:contentDescription="avatar_image"
+        android:focusable="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/default_avatar"
+        tools:ignore="ImageContrastCheck" />
+
+    <ImageView
+        android:id="@+id/insert_img"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:contentDescription="Insert_image"
+        android:src="@drawable/circle_shape"
+        android:layout_alignBottom="@id/avatar_image"
+        android:layout_alignEnd="@id/avatar_image"
+        android:layout_marginBottom="-10dp"
+        android:layout_marginEnd="-10dp"
+        app:tint="#0000FF" />
+
+
+</RelativeLayout>
